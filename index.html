@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>College Navigation</title>
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <h2>College Navigation</h2>
+
+  <!-- Controls -->
+  <div class="controls">
+
+    <select id="startSelect">
+      <option value="">Select Source</option>
+    </select>
+
+    <select id="endSelect">
+      <option value="">Select Destination</option>
+    </select>
+
+    <button onclick="showPath()">Show Path</button>
+  </div>
+
+  <!-- ✅ ONE map container ONLY -->
+  <div id="map"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script src="https://unpkg.com/leaflet-rotate@0.2.8/dist/leaflet-rotate-src.js"></script>
+
+  <!-- Your JS -->
+  <script src="app.js"></script>
+
+</body>
+</html>
+
+
